@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+header {
+    background: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+
+header nav {
+    background: #ff6b6b;
+    padding: 10px 0;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* HERO SECTION */
+.hero {
+    background: url('https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=1000')
+        center/cover no-repeat;
+    color: white;
+    padding: 120px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 36px;
+    font-weight: bold;
+}
+
+.hero p {
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+/* ABOUT */
+.about {
+    padding: 40px 20px;
+    background: #2d3e50;
+    color: white;
+}
+
+.about h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+/* OFFER */
+.offer {
+    background: #f5c465;
+    padding: 40px;
+    text-align: center;
+}
+
+.offer button {
+    background: #1e293b;
+    color: white;
+    padding: 12px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 6px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+/* WHY SECTION */
+.why {
+    background: #59c3a5;
+    padding: 40px 20px;
+}
+
+.why h2 {
+    color: white;
+    margin-bottom: 15px;
+}
+
+.why ul {
+    list-style: none;
+    margin-bottom: 20px;
+}
+
+.why ul li {
+    color: white;
+    font-size: 18px;
+    margin: 8px 0;
+}
+
+.why img {
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 20px;
+}
